@@ -12,7 +12,7 @@ Most devices that were first released between June 2010 and October 2012 should 
 
 ### iPhone
 * iPhone 3GS
-* iPhone 4 (GSM) - Has support for Siri Classic on both iOS 6 and iOS 7.
+* iPhone 4 - Has support for Siri Classic on both iOS 6 and iOS 7.
 * iPhone 4S
 * iPhone 5
 
@@ -20,7 +20,7 @@ Theoretically iPhone 5C is also supported if you somehow get iOS 6 running on it
 
 ### iPod touch
 * iPod touch (4th generation) - Main target device
-* iPod touch (5th generation) - 32 GB and 64 GB models only, 16 GB model not supported.
+* iPod touch (5th generation) - All 32 GB and 64 GB models are supported.
 
 ### iPad
 It is not recommended to run Siri Classic on an iPad, because iPad support is not complete. Use at your own risk.
@@ -33,6 +33,4 @@ The following iPad models support Siri Classic in at least some way:
 ## Incompatible devices
 Any devices that don't support iOS 6 are not supported by Siri Classic. However, here are some iOS 6-capable devices that are not supported by Siri Classic (including those that need unofficial ports):
 * iPod touch (3rd generation) - Not officially iOS 6-capable, unofficial port exists.
-* iPhone 4 (CDMA)
-* iPad 2 (Wi-Fi+CDMA)
-* iPod touch (5th generation) - 16 GB model only. 32 GB and 64 GB models support Siri Classic.
+* iPod touch (5th generation) - 2013 16 GB model only. 32 GB and 64 GB models support Siri Classic.
