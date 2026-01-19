@@ -2,13 +2,18 @@
 A Siri-like app for older devices! Supports iOS 6, and also iOS 7 on some devices!
 
 ## System requirements
-* A compatible device that has OFFICIAL support for iOS 6 (iPhones/iPods released between 2010-2012 work best)
-* iOS 6.0-6.1.6 or any other version of iOS 6.x (iOS 7 support is also available on some devices)
-* A rear camera with video recording capabiltiies
+* A compatible device running iOS 6 (iPhones/iPods released between 2010-2012 work best)
+* A rear camera
 * Working speakers
+* Jailbreak, with AppSync installed (recommended) - Optional if you know how to sign the app
+* Activator (recommended) - Lets you open some more apps
+* Microphone for talking (optional) - Required for 
+
+## Features
+TBA
 
 ## Compatible devices
-Most devices that were first released between June 2010 and October 2012 should be supported, not counting CDMA-only variants.
+Most devices that were first released between June 2010 and October 2012 should be supported.
 
 ### iPhone
 * iPhone 3GS
@@ -25,7 +30,7 @@ Theoretically iPhone 5C is also supported if you somehow get iOS 6 running on it
 ### iPad
 It is not recommended to run Siri Classic on an iPad, because iPad support is not complete. Use at your own risk.
 The following iPad models support Siri Classic in at least some way:
-* iPad 2 - Wi-Fi only and Wi-Fi+GSM models supported
+* iPad 2
 * iPad (3rd generation)
 * iPad (4th generation)
 * iPad mini (1st generatiom)
