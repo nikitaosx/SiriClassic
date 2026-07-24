@@ -1,41 +1,17 @@
 # Siri Classic
-A Siri-like app for older devices! Supports iOS 6, and also iOS 7 on some devices!
+An upcoming Siri-like app for older devices! This chatbot supports iOS 6.0-iOS 6.1.6, or basically any version of iOS 6! Our goal is to as closely recreate the original 2011-2012 Siri as possible.
 
-## System requirements
-* A compatible device running iOS 6 (iPhones/iPods released between 2010-2012 work best)
-* A rear camera
-* Working speakers
-* Jailbreak, with AppSync installed (recommended) - Optional if you know how to sign the app
-* Activator (recommended) - Lets you open some more apps
-* Microphone for talking (optional) - Required for 
+Under normal circumstances, it is required to jailbreak your iDevice before running due to codesigning problems.
+
+Supported devices include iPhone 3GS, iPhone 4, iPod touch 4, iPad 2, iPhone 4S, iPad 3, iPhone 5, iPad mini, iPad 4, and iPod touch 5. With SundanceInH2A, iPod touch 3 and iPad 1 are also supported but it's not recommended because those two are not officially supported. Since this was only tested on iPod touch 4, this project is most optimized for iPhone 4 and iPod touch 4.
 
 ## Features
-TBA
+* Iconic old interface
+* Music playback with playing, pausing, resuming, stopping, shuffling, and looping
+* Can open many system apps, and some of the most popular third party games and apps
+* Calculations and dictionary definitions! (Dictionary definitions require Internet)
+* Doesn't require an Internet connection
+* Super snarky!
 
-## Compatible devices
-Most devices that were first released between June 2010 and October 2012 should be supported.
-
-### iPhone
-* iPhone 3GS
-* iPhone 4 - Has support for Siri Classic on both iOS 6 and iOS 7.
-* iPhone 4S
-* iPhone 5
-
-Theoretically iPhone 5C is also supported if you somehow get iOS 6 running on it with properly working touch drivers, but it would be recognized as iPhone 5.
-
-### iPod touch
-* iPod touch (4th generation) - Main target device
-* iPod touch (5th generation) - All 32 GB and 64 GB models are supported.
-
-### iPad
-It is not recommended to run Siri Classic on an iPad, because iPad support is not complete. Use at your own risk.
-The following iPad models support Siri Classic in at least some way:
-* iPad 2
-* iPad (3rd generation)
-* iPad (4th generation)
-* iPad mini (1st generatiom)
-
-## Incompatible devices
-Any devices that don't support iOS 6 are not supported by Siri Classic. However, here are some iOS 6-capable devices that are not supported by Siri Classic (including those that need unofficial ports):
-* iPod touch (3rd generation) - Not officially iOS 6-capable, unofficial port exists.
-* iPod touch (5th generation) - 2013 16 GB model only. 32 GB and 64 GB models support Siri Classic.
+## Limitations
+The most notable limitation is that you can't actually talk to Siri like you could with the real one. The reason for this is because Apple didn't provide any official speech-to-text APIs, OpenEars is too limited for the project's goal, and all cloud APIs have either went down or dropped support for iOS 6. However, on devices that officially supported Siri (iPhone 4S, iPhone 5, iPad 3, iPad 4, iPad mini, iPod touch 5) enabling dictation might work. Also Siri will not be able to talk to you unless you turn on VoiceOver.
