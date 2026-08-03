@@ -13,6 +13,7 @@ Supported devices include iPhone 3GS, iPhone 4, iPod touch 4, iPad 2, iPhone 4S,
 * System information (iOS version/device model, jailbreak status, Internet connection
 * Actually talks to you!
 * Weather and time support with world clock for some cities (weather provided by Wttr.in, Internet required)
+* Posting to Twitter and Facebook (you need some fixer tweak for that tho)
 * Super snarky stories and jokes!
 
 ## Limitations
