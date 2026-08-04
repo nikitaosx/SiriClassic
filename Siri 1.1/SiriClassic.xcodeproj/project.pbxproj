@@ -1,0 +1,378 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		110194763011FBB60066C011 /* MediaPlayer.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 110194753011FBB60066C011 /* MediaPlayer.framework */; };
+		11036CB83012CCE4007E30FD /* Social.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 11036CB73012CCE4007E30FD /* Social.framework */; };
+		1103E22130106E5A0024F904 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1103E22030106E5A0024F904 /* UIKit.framework */; };
+		1103E22330106E5A0024F904 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1103E22230106E5A0024F904 /* Foundation.framework */; };
+		1103E22530106E5A0024F904 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1103E22430106E5A0024F904 /* CoreGraphics.framework */; };
+		1103E22B30106E5A0024F904 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1103E22930106E5A0024F904 /* InfoPlist.strings */; };
+		1103E22D30106E5A0024F904 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 1103E22C30106E5A0024F904 /* main.m */; };
+		1103E23130106E5A0024F904 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1103E23030106E5A0024F904 /* AppDelegate.m */; };
+		1103E23330106E5A0024F904 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 1103E23230106E5A0024F904 /* Default.png */; };
+		1103E23530106E5A0024F904 /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 1103E23430106E5A0024F904 /* Default@2x.png */; };
+		1103E23730106E5A0024F904 /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 1103E23630106E5A0024F904 /* Default-568h@2x.png */; };
+		1103E23A30106E5A0024F904 /* MainStoryboard.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1103E23830106E5A0024F904 /* MainStoryboard.storyboard */; };
+		1103E23D30106E5A0024F904 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 1103E23C30106E5A0024F904 /* ViewController.m */; };
+		1103E24430106F2E0024F904 /* siri4.png in Resources */ = {isa = PBXBuildFile; fileRef = 1103E24330106F2E0024F904 /* siri4.png */; };
+		1103E24630106F310024F904 /* siri3gs.png in Resources */ = {isa = PBXBuildFile; fileRef = 1103E24530106F310024F904 /* siri3gs.png */; };
+		110AEACE301075B000209F2A /* ios6siribg.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 110AEACD301075B000209F2A /* ios6siribg.jpg */; };
+		110AEAD0301075B600209F2A /* ios6siriicon.png in Resources */ = {isa = PBXBuildFile; fileRef = 110AEACF301075B600209F2A /* ios6siriicon.png */; };
+		110FCEAB301088E2002D69CC /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 110FCEAA301088E2002D69CC /* AudioToolbox.framework */; };
+		111615443021A6D2003B6980 /* Accounts.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 111615433021A6D2003B6980 /* Accounts.framework */; };
+		111C546F30142CB100E1A5E0 /* Settings.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 111C546E30142CB100E1A5E0 /* Settings.bundle */; };
+		112868093013266B003D4101 /* Reachability.m in Sources */ = {isa = PBXBuildFile; fileRef = 112868083013266B003D4101 /* Reachability.m */; };
+		1128680B301328FE003D4101 /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1128680A301328FE003D4101 /* SystemConfiguration.framework */; };
+		118594B13014B56C00689DB9 /* ios7mic.png in Resources */ = {isa = PBXBuildFile; fileRef = 118594B03014B56C00689DB9 /* ios7mic.png */; };
+		119D52DB301410C900843150 /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 119D52DA301410C900843150 /* MapKit.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+		119D52DD3014122B00843150 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 119D52DC3014122B00843150 /* CoreLocation.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+		11E5504B3017251B006EE39F /* EventKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 11E5504A3017251A006EE39F /* EventKit.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		110194753011FBB60066C011 /* MediaPlayer.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MediaPlayer.framework; path = System/Library/Frameworks/MediaPlayer.framework; sourceTree = SDKROOT; };
+		11036CB73012CCE4007E30FD /* Social.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Social.framework; path = System/Library/Frameworks/Social.framework; sourceTree = SDKROOT; };
+		1103E21D30106E5A0024F904 /* SiriClassic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SiriClassic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1103E22030106E5A0024F904 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		1103E22230106E5A0024F904 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		1103E22430106E5A0024F904 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		1103E22830106E5A0024F904 /* SiriClassic-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "SiriClassic-Info.plist"; sourceTree = "<group>"; };
+		1103E22A30106E5A0024F904 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		1103E22C30106E5A0024F904 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		1103E22E30106E5A0024F904 /* SiriClassic-Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "SiriClassic-Prefix.pch"; sourceTree = "<group>"; };
+		1103E22F30106E5A0024F904 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		1103E23030106E5A0024F904 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		1103E23230106E5A0024F904 /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
+		1103E23430106E5A0024F904 /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default@2x.png"; sourceTree = "<group>"; };
+		1103E23630106E5A0024F904 /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
+		1103E23930106E5A0024F904 /* en */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = en; path = en.lproj/MainStoryboard.storyboard; sourceTree = "<group>"; };
+		1103E23B30106E5A0024F904 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		1103E23C30106E5A0024F904 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		1103E24330106F2E0024F904 /* siri4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = siri4.png; sourceTree = "<group>"; };
+		1103E24530106F310024F904 /* siri3gs.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = siri3gs.png; sourceTree = "<group>"; };
+		110AEACD301075B000209F2A /* ios6siribg.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; name = ios6siribg.jpg; path = ../../../Pictures/ios6siribg.jpg; sourceTree = "<group>"; };
+		110AEACF301075B600209F2A /* ios6siriicon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = ios6siriicon.png; path = ../../../Pictures/ios6siriicon.png; sourceTree = "<group>"; };
+		110E41E4301468F60014F755 /* SiriClassic.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = SiriClassic.entitlements; sourceTree = "<group>"; };
+		110FCEAA301088E2002D69CC /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		111615433021A6D2003B6980 /* Accounts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accounts.framework; path = System/Library/Frameworks/Accounts.framework; sourceTree = SDKROOT; };
+		111C546E30142CB100E1A5E0 /* Settings.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = Settings.bundle; sourceTree = "<group>"; };
+		112868073013266B003D4101 /* Reachability.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Reachability.h; sourceTree = "<group>"; };
+		112868083013266B003D4101 /* Reachability.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Reachability.m; sourceTree = "<group>"; };
+		1128680A301328FE003D4101 /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = System/Library/Frameworks/SystemConfiguration.framework; sourceTree = SDKROOT; };
+		118594B03014B56C00689DB9 /* ios7mic.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = ios7mic.png; path = ../../../Pictures/ios7mic.png; sourceTree = "<group>"; };
+		119D52DA301410C900843150 /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
+		119D52DC3014122B00843150 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		11E5504A3017251A006EE39F /* EventKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKit.framework; path = System/Library/Frameworks/EventKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1103E21A30106E5A0024F904 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				111615443021A6D2003B6980 /* Accounts.framework in Frameworks */,
+				11E5504B3017251B006EE39F /* EventKit.framework in Frameworks */,
+				119D52DD3014122B00843150 /* CoreLocation.framework in Frameworks */,
+				119D52DB301410C900843150 /* MapKit.framework in Frameworks */,
+				1128680B301328FE003D4101 /* SystemConfiguration.framework in Frameworks */,
+				11036CB83012CCE4007E30FD /* Social.framework in Frameworks */,
+				110194763011FBB60066C011 /* MediaPlayer.framework in Frameworks */,
+				110FCEAB301088E2002D69CC /* AudioToolbox.framework in Frameworks */,
+				1103E22130106E5A0024F904 /* UIKit.framework in Frameworks */,
+				1103E22330106E5A0024F904 /* Foundation.framework in Frameworks */,
+				1103E22530106E5A0024F904 /* CoreGraphics.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1103E21430106E5A0024F904 = {
+			isa = PBXGroup;
+			children = (
+				1103E24530106F310024F904 /* siri3gs.png */,
+				1103E24330106F2E0024F904 /* siri4.png */,
+				1103E22630106E5A0024F904 /* SiriClassic */,
+				1103E21F30106E5A0024F904 /* Frameworks */,
+				1103E21E30106E5A0024F904 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1103E21E30106E5A0024F904 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1103E21D30106E5A0024F904 /* SiriClassic.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1103E21F30106E5A0024F904 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				111615433021A6D2003B6980 /* Accounts.framework */,
+				11E5504A3017251A006EE39F /* EventKit.framework */,
+				119D52DC3014122B00843150 /* CoreLocation.framework */,
+				119D52DA301410C900843150 /* MapKit.framework */,
+				1128680A301328FE003D4101 /* SystemConfiguration.framework */,
+				11036CB73012CCE4007E30FD /* Social.framework */,
+				110194753011FBB60066C011 /* MediaPlayer.framework */,
+				110FCEAA301088E2002D69CC /* AudioToolbox.framework */,
+				1103E22030106E5A0024F904 /* UIKit.framework */,
+				1103E22230106E5A0024F904 /* Foundation.framework */,
+				1103E22430106E5A0024F904 /* CoreGraphics.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		1103E22630106E5A0024F904 /* SiriClassic */ = {
+			isa = PBXGroup;
+			children = (
+				110E41E4301468F60014F755 /* SiriClassic.entitlements */,
+				112868073013266B003D4101 /* Reachability.h */,
+				112868083013266B003D4101 /* Reachability.m */,
+				1103E22F30106E5A0024F904 /* AppDelegate.h */,
+				1103E23030106E5A0024F904 /* AppDelegate.m */,
+				1103E23830106E5A0024F904 /* MainStoryboard.storyboard */,
+				1103E23B30106E5A0024F904 /* ViewController.h */,
+				1103E23C30106E5A0024F904 /* ViewController.m */,
+				1103E22730106E5A0024F904 /* Supporting Files */,
+				111C546E30142CB100E1A5E0 /* Settings.bundle */,
+			);
+			path = SiriClassic;
+			sourceTree = "<group>";
+		};
+		1103E22730106E5A0024F904 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				118594B03014B56C00689DB9 /* ios7mic.png */,
+				110AEACD301075B000209F2A /* ios6siribg.jpg */,
+				1103E22830106E5A0024F904 /* SiriClassic-Info.plist */,
+				1103E22930106E5A0024F904 /* InfoPlist.strings */,
+				1103E22C30106E5A0024F904 /* main.m */,
+				110AEACF301075B600209F2A /* ios6siriicon.png */,
+				1103E22E30106E5A0024F904 /* SiriClassic-Prefix.pch */,
+				1103E23230106E5A0024F904 /* Default.png */,
+				1103E23430106E5A0024F904 /* Default@2x.png */,
+				1103E23630106E5A0024F904 /* Default-568h@2x.png */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1103E21C30106E5A0024F904 /* SiriClassic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1103E24030106E5A0024F904 /* Build configuration list for PBXNativeTarget "SiriClassic" */;
+			buildPhases = (
+				1103E21930106E5A0024F904 /* Sources */,
+				1103E21A30106E5A0024F904 /* Frameworks */,
+				1103E21B30106E5A0024F904 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SiriClassic;
+			productName = SiriClassic;
+			productReference = 1103E21D30106E5A0024F904 /* SiriClassic.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1103E21530106E5A0024F904 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0460;
+				ORGANIZATIONNAME = Nikita;
+			};
+			buildConfigurationList = 1103E21830106E5A0024F904 /* Build configuration list for PBXProject "SiriClassic" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 1103E21430106E5A0024F904;
+			productRefGroup = 1103E21E30106E5A0024F904 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1103E21C30106E5A0024F904 /* SiriClassic */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1103E21B30106E5A0024F904 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1103E22B30106E5A0024F904 /* InfoPlist.strings in Resources */,
+				1103E23330106E5A0024F904 /* Default.png in Resources */,
+				1103E23530106E5A0024F904 /* Default@2x.png in Resources */,
+				1103E23730106E5A0024F904 /* Default-568h@2x.png in Resources */,
+				1103E23A30106E5A0024F904 /* MainStoryboard.storyboard in Resources */,
+				1103E24430106F2E0024F904 /* siri4.png in Resources */,
+				1103E24630106F310024F904 /* siri3gs.png in Resources */,
+				110AEACE301075B000209F2A /* ios6siribg.jpg in Resources */,
+				110AEAD0301075B600209F2A /* ios6siriicon.png in Resources */,
+				111C546F30142CB100E1A5E0 /* Settings.bundle in Resources */,
+				118594B13014B56C00689DB9 /* ios7mic.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1103E21930106E5A0024F904 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1103E22D30106E5A0024F904 /* main.m in Sources */,
+				1103E23130106E5A0024F904 /* AppDelegate.m in Sources */,
+				1103E23D30106E5A0024F904 /* ViewController.m in Sources */,
+				112868093013266B003D4101 /* Reachability.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		1103E22930106E5A0024F904 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1103E22A30106E5A0024F904 /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		1103E23830106E5A0024F904 /* MainStoryboard.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1103E23930106E5A0024F904 /* en */,
+			);
+			name = MainStoryboard.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1103E23E30106E5A0024F904 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		1103E23F30106E5A0024F904 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1103E24130106E5A0024F904 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SiriClassic/SiriClassic.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "SiriClassic/SiriClassic-Prefix.pch";
+				INFOPLIST_FILE = "SiriClassic/SiriClassic-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE = "";
+				WRAPPER_EXTENSION = app;
+			};
+			name = Debug;
+		};
+		1103E24230106E5A0024F904 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SiriClassic/SiriClassic.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "SiriClassic/SiriClassic-Prefix.pch";
+				INFOPLIST_FILE = "SiriClassic/SiriClassic-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE = "";
+				WRAPPER_EXTENSION = app;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1103E21830106E5A0024F904 /* Build configuration list for PBXProject "SiriClassic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1103E23E30106E5A0024F904 /* Debug */,
+				1103E23F30106E5A0024F904 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1103E24030106E5A0024F904 /* Build configuration list for PBXNativeTarget "SiriClassic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1103E24130106E5A0024F904 /* Debug */,
+				1103E24230106E5A0024F904 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1103E21530106E5A0024F904 /* Project object */;
+}
