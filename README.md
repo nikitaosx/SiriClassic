@@ -1,5 +1,5 @@
 # Siri Classic
-An upcoming Siri-like app for older devices! This chatbot supports iOS 6.0-iOS 6.1.6, or basically any version of iOS 6! Our goal is to as closely recreate the original 2011-2012 Siri as possible.
+A Siri-like app for older devices! This chatbot supports iOS 6.0-iOS 6.1.6, or basically any version of iOS 6! Our goal is to as closely recreate the original 2011-2012 Siri as possible.
 
 Under normal circumstances, it is required to jailbreak your iDevice before running due to codesigning problems.
 
