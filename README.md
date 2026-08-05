@@ -5,10 +5,12 @@ Under normal circumstances, it is required to jailbreak your iDevice before runn
 
 Supported devices include iPhone 3GS, iPhone 4, iPod touch 4, iPad 2, iPhone 4S, iPad 3, iPhone 5, iPad mini, iPad 4, and iPod touch 5. With SundanceInH2A, iPod touch 3 and iPad 1 are also supported but it's not recommended because those two are not officially supported. Since this was only tested on iPod touch 4, this project is most optimized for iPhone 4 and iPod touch 4.
 
-Since version 1.1, on iPhone 4 and iPad 2, the range of supported iOS versions is wider than just iOS 6.0-6.1.6. On iPhone 4, Siri Classic supports iOS 6.0 to iOS 7.1.2, and on iPad 2 Siri Classic goes all the way to iOS 9.3.6!
+Since version 1.1, on iPhone 4 and iPad 2, the range of supported iOS versions is wider than just iOS 6.0-6.1.6. On iPhone 4, Siri Classic supports iOS 6.0 to iOS 7.1.2, and on iPad 2 Siri Classic goes all the way to iOS 8.4.1!
+
+iOS 9 is no longer supported as of version 1.2 due to it breaking the app opening feature
 
 ## Features
-* Iconic old interface (With a new spin on it on iOS 7-9!)
+* Iconic old interface (With a new spin on it on iOS 7 and 8!)
 * Music playback with playing, pausing, resuming, stopping, shuffling, and looping
 * Can open many system apps, and some of the most popular third party games and apps
 * Calculations and dictionary definitions! (Dictionary definitions require Internet on first time to download)
